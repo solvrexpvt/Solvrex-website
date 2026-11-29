@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "@solvrex/ui/styles/globals.css";
-import { Navbar, Footer, siteConfig, BubbleBackground } from "@solvrex/ui";
+ import "@solvrex/ui/styles/globals.css";
+  import { Navbar, Footer, siteConfig, BubbleBackground } from "@solvrex/ui";
 
 const inter = Inter({
   subsets: ["latin"],
