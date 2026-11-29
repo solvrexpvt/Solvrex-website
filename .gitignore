@@ -1,0 +1,51 @@
+# dependencies
+/node_modules
+node_modules/
+
+# next.js
+/.next/
+/out/
+
+# production / build
+/build
+dist/
+
+# misc
+.DS_Store
+*.pem
+*.local
+
+# debug logs
+npm-debug.log*
+npm-error.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pnpm-error.log
+
+# local env files
+.env
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# figma export (inspection only)
+_figma_design.zip
+
+# internal working plan (not committed)
+CLAUDE.md
+
+# monorepo build/deps
+.next/
+node_modules/
